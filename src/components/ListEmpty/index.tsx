@@ -1,4 +1,4 @@
-import { Container } from "../styles";
+import { Container } from "../Loading/styles";
 import { Message } from "./styles";
 
 type Props = {

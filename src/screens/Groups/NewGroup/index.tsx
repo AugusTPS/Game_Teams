@@ -2,7 +2,7 @@ import { Header } from "@components/Header";
 import { Container } from "../styles";
 import { Content, Icon } from "./styles";
 import { Highlight } from "@components/Highlight";
-import { Input } from "@components/Loading/Input";
+import { Input } from "@components/Input";
 import { useTheme } from "styled-components/native";
 import { Button } from "@components/Button";
 
